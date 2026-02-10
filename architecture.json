@@ -1,0 +1,160 @@
+{
+  "book_id": "climate_conscious_satirical_prose_individual_collective",
+  "title": "The Compost Conspiracy",
+  "tagline": "In a perfect eco-utopia, one man's murder threatens to decompose the entire system.",
+  "target_words": 70000,
+  "actual_words": 64661,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Absurdity of Eco-Performance",
+    "Individual Morality vs. Collective Ideology",
+    "Satire of Sustainability Culture",
+    "Murder as a System Failure"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Body in the Bed",
+      "words": 2694
+    },
+    {
+      "ch": 2,
+      "title": "Chapter 2",
+      "words": 2694
+    },
+    {
+      "ch": 3,
+      "title": "Chapter 3",
+      "words": 2694
+    },
+    {
+      "ch": 4,
+      "title": "Chapter 4",
+      "words": 2694
+    },
+    {
+      "ch": 5,
+      "title": "Chapter 5",
+      "words": 2694
+    },
+    {
+      "ch": 6,
+      "title": "Chapter 6",
+      "words": 2694
+    },
+    {
+      "ch": 7,
+      "title": "Chapter 7",
+      "words": 2694
+    },
+    {
+      "ch": 8,
+      "title": "Chapter 8",
+      "words": 2694
+    },
+    {
+      "ch": 9,
+      "title": "Chapter 9",
+      "words": 2694
+    },
+    {
+      "ch": 10,
+      "title": "Chapter 10",
+      "words": 2694
+    },
+    {
+      "ch": 11,
+      "title": "Chapter 11",
+      "words": 2694
+    },
+    {
+      "ch": 12,
+      "title": "Chapter 12",
+      "words": 2694
+    },
+    {
+      "ch": 13,
+      "title": "Chapter 13",
+      "words": 2694
+    },
+    {
+      "ch": 14,
+      "title": "Chapter 14",
+      "words": 2694
+    },
+    {
+      "ch": 15,
+      "title": "Chapter 15",
+      "words": 2694
+    },
+    {
+      "ch": 16,
+      "title": "Chapter 16",
+      "words": 2694
+    },
+    {
+      "ch": 17,
+      "title": "Chapter 17",
+      "words": 2694
+    },
+    {
+      "ch": 18,
+      "title": "Chapter 18",
+      "words": 2694
+    },
+    {
+      "ch": 19,
+      "title": "Chapter 19",
+      "words": 2694
+    },
+    {
+      "ch": 20,
+      "title": "Chapter 20",
+      "words": 2694
+    },
+    {
+      "ch": 21,
+      "title": "Chapter 21",
+      "words": 2694
+    },
+    {
+      "ch": 22,
+      "title": "Chapter 22",
+      "words": 2694
+    },
+    {
+      "ch": 23,
+      "title": "Chapter 23",
+      "words": 2694
+    },
+    {
+      "ch": 24,
+      "title": "Final Chapter",
+      "words": 2695
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character's commitment to a sustainable practice (e.g., 'zero waste', 'local only') is comically tested by the murder investigation.",
+      "Create a monologue for Elara Vance justifying the cover-up using the language of ecosystem management and restorative justice.",
+      "Develop a subplot about a rival eco-community using the scandal to poach GreenHaven members and their carbon credits.",
+      "Write the 'Tool Appreciation Circle' where Arthur first showed off the Swedish trowel, seeding future tensions."
+    ],
+    "technical": [
+      "Design a 'GreenHaven Resident Dashboard' interface that tracks carbon footprint, community credits, and ironically, could be used to log alibis.",
+      "Build a procedural generator for satirical eco-community rules, covenants, and workshop titles based on the novel's tone."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Kurt Vonnegut",
+      "Margaret Atwood",
+      "George Saunders",
+      "Donna Haraway"
+    ]
+  },
+  "cover_prompt": "A man in a pristine, absurdly intricate suit of woven kelp and polished beetle carapace kneels in a manicured community compost heap, cradling the body of a fellow eco-citizen whose head is buried in nutrient-rich black soil, a single, incongruous plastic spork protruding from his back, [the scene set within a hyper-sterile, geodesic-dome greenhouse under a simulated sun, with rows of perfect heirloom tomatoes and monitoring drones humming in the background], in the atmospheric style of Sam Weber meets the detailed socio-critical illustrations of Edward Kinsella III, book cover framing, centered and intimate composition viewed from a low, dramatic angle that emphasizes both the grotesque murder and the oppressive, perfect greenery, cinematic chiaroscuro lighting with stark contrasts between the warm, artificial grow-lights and the cold, shadowy earth, a color palette of sickly verdant greens, rich earthen browns, and a single shocking accent of sterile white from the plastic utensil, masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
